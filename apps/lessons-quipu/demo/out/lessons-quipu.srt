@@ -1,0 +1,99 @@
+1
+00:00:03,203 --> 00:00:06,968
+A year of incidents shouldn’t end as a flat list of titles
+
+2
+00:00:06,968 --> 00:00:10,603
+— here it hangs as a knotted-cord quipu in winter light.
+
+3
+00:00:11,573 --> 00:00:16,246
+Each pendant cord is one contributing factor; every knot is an
+
+4
+00:00:16,246 --> 00:00:20,693
+incident sized by severity and spaced by real elapsed time.
+
+5
+00:00:21,493 --> 00:00:25,577
+Glowing knots carry an adopted lesson. Dull, loose knots
+
+6
+00:00:25,577 --> 00:00:29,733
+have none, and faint loops tie repeating causes together.
+
+7
+00:00:30,535 --> 00:00:34,140
+Switching to the Severity lens dims minor incidents
+
+8
+00:00:34,140 --> 00:00:37,675
+so critical and major knots stand out immediately.
+
+9
+00:00:38,480 --> 00:00:44,080
+The System lens highlights repeating system-and-factor pairs that recurred within 180 days.
+
+10
+00:00:44,888 --> 00:00:49,438
+Today’s panel ranks what needs attention now: unlearned
+
+11
+00:00:49,438 --> 00:00:53,988
+Sev 1–2 incidents, overdue actions, and fading lessons.
+
+12
+00:00:54,793 --> 00:00:57,653
+Clicking an item focuses its knot and opens the
+
+13
+00:00:57,653 --> 00:01:01,183
+incident card with its factors, lessons, and open actions.
+
+14
+00:01:01,994 --> 00:01:08,124
+View-as switches between the Reliability lead’s full chronicle and an Incident owner’s slice.
+
+15
+00:01:08,935 --> 00:01:13,935
+Switching back to Reliability lead restores the full nine-cord view.
+
+16
+00:01:14,749 --> 00:01:19,239
+List view gives an accessible table of the exact same incidents per factor.
+
+17
+00:01:20,047 --> 00:01:24,686
+Read the cords measures learning instead of counting incidents:
+
+18
+00:01:24,686 --> 00:01:29,177
+180-day repeat rate, action closure, and restore-time trends.
+
+19
+00:01:29,989 --> 00:01:33,357
+In Lesson loom, reliability leads adopt or retire
+
+20
+00:01:33,357 --> 00:01:37,069
+lessons, while freshness decays on a 90-day half-life.
+
+21
+00:01:37,879 --> 00:01:41,301
+Untie tracks open follow-up actions by overdue
+
+22
+00:01:41,301 --> 00:01:44,649
+bucket so subsidiary cords don’t stay frayed.
+
+23
+00:01:45,449 --> 00:01:48,042
+Tie a knot records a new incident with its
+
+24
+00:01:48,042 --> 00:01:51,869
+contributing factors and initial follow-up action in one step.
+
+25
+00:01:52,670 --> 00:01:56,720
+And Year book prints the full chronicle for the annual reliability review.
